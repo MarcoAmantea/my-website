@@ -1,0 +1,184 @@
+[
+  {
+    "category": "website",
+    "image": "/projects/amalfira.webp",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Netlify"
+    ],
+    "badge": {
+      "it": "Luxury Hospitality",
+      "en": "Luxury Hospitality"
+    },
+    "liveUrl": "https://amalfiraluxuryseaviewrooftop.com/?preview=amalfi",
+    "title": {
+      "it": "AmalfiRa — Luxury Seaview Rooftop",
+      "en": "AmalfiRa — Luxury Seaview Rooftop"
+    },
+    "desc": {
+      "it": "Sito vetrina per il B&B AmalfiRa, con focus su immagine premium, prenotazione e presentazione elegante della struttura.",
+      "en": "Showcase website for AmalfiRa B&B, focused on premium visuals, booking and elegant presentation."
+    },
+    "id": "amalfira",
+    "name": "AmalfiRa",
+    "imageType": "screenshot"
+  },
+  {
+    "category": "website",
+    "image": "/projects/mudif.webp",
+    "tags": [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "Firebase",
+      "Strapi"
+    ],
+    "badge": {
+      "it": "Museo / Archivio Digitale",
+      "en": "Museum / Digital Archive"
+    },
+    "liveUrl": "https://ildidrammo.com/",
+    "title": {
+      "it": "MuDiF — Museo Didattico della Fotografia",
+      "en": "MuDiF — Educational Photography Museum"
+    },
+    "desc": {
+      "it": "Sito istituzionale del museo didattico della fotografia, sviluppato con Next.js, React e Tailwind, con integrazione Firebase e Strapi per la gestione dei contenuti.",
+      "en": "Official website of the educational photography museum, built with Next.js, React and Tailwind, with Firebase and Strapi integration for content management."
+    },
+    "id": "mudif",
+    "name": "MuDiF",
+    "imageType": "screenshot"
+  },
+  {
+    "category": "website",
+    "image": "/projects/sipario-aperto.webp",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Responsive"
+    ],
+    "badge": {
+      "it": "Teatro / Cultura",
+      "en": "Theatre / Culture"
+    },
+    "liveUrl": "https://teatrolalocandina.it/",
+    "title": {
+      "it": "Sipario Aperto",
+      "en": "Sipario Aperto"
+    },
+    "desc": {
+      "it": "Sito web per la compagnia teatrale Sipario Aperto, pensato per raccontare eventi, spettacoli, identità artistica e presenza online della compagnia.",
+      "en": "Website for the theatre company Sipario Aperto, designed to present events, shows and the artistic identity of the company."
+    },
+    "id": "sipario-aperto",
+    "name": "Sipario Aperto",
+    "imageType": "screenshot"
+  },
+  {
+    "category": "mobile",
+    "image": "/projects/subzilla.webp",
+    "tags": [
+      "React Native",
+      "Android",
+      "Reminder",
+      "Smart Notifications"
+    ],
+    "badge": {
+      "it": "App Mobile / Productivity",
+      "en": "Mobile App / Productivity"
+    },
+    "liveUrl": "https://play.google.com/store/apps/details?id=com.ienashow.abbonamentiapp",
+    "title": {
+      "it": "Subzilla",
+      "en": "Subzilla"
+    },
+    "desc": {
+      "it": "Applicazione Android pensata per ricordare gli abbonamenti attivi, con promemoria intelligenti e notifiche utili per evitare rinnovi dimenticati.",
+      "en": "Android app designed to track active subscriptions, with smart reminders and notifications to avoid unwanted renewals."
+    },
+    "id": "subzilla",
+    "name": "Subzilla",
+    "imageType": "icon"
+  },
+  {
+    "category": "mobile",
+    "image": "/projects/password-goblin.webp",
+    "tags": [
+      "React Native",
+      "Expo",
+      "PIN",
+      "Biometria"
+    ],
+    "badge": {
+      "it": "App Mobile / Security",
+      "en": "Mobile App / Security"
+    },
+    "liveUrl": "https://play.google.com/store/apps/details?id=com.subzillamark.passwordgoblin&hl=it",
+    "title": {
+      "it": "Password Goblin",
+      "en": "Password Goblin"
+    },
+    "desc": {
+      "it": "App mobile per memorizzare in modo sicuro le password dei vari servizi, protetta da PIN o impronta digitale e sviluppata con React Native ed Expo.",
+      "en": "Mobile app to securely store passwords for different services, protected by PIN or fingerprint and built with React Native and Expo."
+    },
+    "id": "password-goblin",
+    "name": "Password Goblin",
+    "imageType": "icon"
+  },
+  {
+    "category": "webapp",
+    "image": "/projects/madrearte.png",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Gestionale",
+      "Prenotazioni Posti"
+    ],
+    "badge": {
+      "it": "WebApp / Teatro",
+      "en": "Web App / Theatre"
+    },
+    "liveUrl": "https://botteghino.madrearte.it/",
+    "title": {
+      "it": "Sistema Prenotazioni Posti — Teatro Madrearte",
+      "en": "Seat Booking System — Madrearte Theatre"
+    },
+    "desc": {
+      "it": "Web app gestionale che ho progettato e sviluppato per la gestione di prenotazioni, posti e organizzazione degli spettatori.",
+      "en": "Management web app I designed and developed to handle bookings, seats and audience organization."
+    },
+    "id": "madrearte",
+    "name": "Teatro Madrearte",
+    "imageType": "screenshot"
+  },
+  {
+    "category": "webapp",
+    "image": "/projects/sipario-booking.webp",
+    "youtubeId": "Ap3zyIxTrXc",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Gestionale",
+      "Prenotazioni Posti"
+    ],
+    "badge": {
+      "it": "WebApp / Teatro",
+      "en": "Web App / Theatre"
+    },
+    "liveUrl": "https://booking.teatrolalocandina.it/",
+    "title": {
+      "it": "Sistema Prenotazioni Posti — Sipario Aperto",
+      "en": "Seat Booking System — Sipario Aperto"
+    },
+    "desc": {
+      "it": "Web app gestionale che ho progettato e sviluppato per la gestione di prenotazioni, posti e organizzazione degli spettatori.",
+      "en": "Management web app I designed and developed to handle bookings, seats and audience organization."
+    },
+    "id": "sipario-booking",
+    "name": "Sipario / Booking",
+    "imageType": "screenshot"
+  }
+]
